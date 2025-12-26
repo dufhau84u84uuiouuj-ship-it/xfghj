@@ -1,0 +1,18 @@
+{
+  "appId": "triple.tools.app",
+  "appName": "triple-tools-app",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#2C6E58"
+    },
+    "StatusBar": {
+      "backgroundColor": "#2C6E58",
+      "style": "light"
+    }
+  }
+}
